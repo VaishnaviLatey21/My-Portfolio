@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FORCED DARK MODE - TECH/TERMINAL AESTHETIC */
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+  
+  /* Zinc 950 Base */
+  --background: 240 10% 4%;
+  --foreground: 0 0% 98%;
+  
+  /* Zinc 900 Cards */
+  --card: 240 10% 6%;
+  --card-foreground: 0 0% 98%;
+  
+  /* Popovers */
+  --popover: 240 10% 6%;
+  --popover-foreground: 0 0% 98%;
+  
+  /* Emerald 500 - Terminal Green Accent */
+  --primary: 152 69% 31%;
+  --primary-foreground: 0 0% 98%;
+  
+  /* Zinc 800 Muted */
+  --secondary: 240 4% 16%;
+  --secondary-foreground: 0 0% 98%;
+  
+  --muted: 240 5% 15%;
+  --muted-foreground: 240 5% 65%;
+  
+  /* Blue Accent */
+  --accent: 217 91% 60%;
+  --accent-foreground: 0 0% 98%;
+  
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  
+  /* Zinc 800 Borders */
+  --border: 240 5% 15%;
+  --input: 240 5% 15%;
+  --ring: 152 69% 31%;
+  
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary-foreground;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+  
+  /* Custom Scrollbar for a premium feel */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-secondary rounded-full border-2 border-background;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(16, 185, 129, 0.5), 0 0 20px rgba(16, 185, 129, 0.3);
+  }
+  
+  .box-glow {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.1), inset 0 0 15px rgba(16, 185, 129, 0.05);
+  }
+  
+  .glass-panel {
+    @apply bg-card/60 backdrop-blur-md border border-white/5;
+  }
+  
+  .terminal-window {
+    @apply bg-[#0D0D12] border border-border rounded-xl overflow-hidden shadow-2xl;
+  }
+  
+  .terminal-header {
+    @apply bg-[#1A1A24] px-4 py-2 flex items-center gap-2 border-b border-border/50;
+  }
+}
