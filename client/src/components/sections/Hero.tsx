@@ -47,7 +47,7 @@ export function Hero() {
 
           <div className="flex flex-wrap items-center gap-3 mt-4">
             <a
-              href="https://gitlab.com/Vaishnavi.21"
+              href="https://github.com/VaishnaviLatey21"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-xl bg-secondary/30 border border-border/50 flex items-center gap-2 hover-elevate transition-all group overflow-hidden relative"

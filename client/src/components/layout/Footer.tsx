@@ -9,7 +9,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground mt-1">DevOps Engineer</p>
           <div className="flex items-center justify-center gap-5 mt-4">
             <a
-              href="https://gitlab.com/Vaishnavi.21"
+              href="https://github.com/VaishnaviLatey21"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-primary transition-colors"
